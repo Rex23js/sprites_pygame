@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sprites</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="panel">
+      <div class="panel-copy">
+        <p class="eyebrow">Sprite Demo</p>
+        <h1>Ataque do sapo no navegador</h1>
+        <p>
+          A animação usa os mesmos frames do projeto em `pygame`, agora renderizados em uma
+          página web.
+        </p>
+      </div>
+
+      <div class="stage-wrap">
+        <canvas
+          id="scene"
+          class="stage"
+          width="640"
+          height="480"
+          aria-label="Cena com a animação do sapo"
+        ></canvas>
+      </div>
+
+      <div class="controls">
+        <button id="attackButton" type="button">Atacar</button>
+        <p>Pressione qualquer tecla ou toque no botão para disparar a animação.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
